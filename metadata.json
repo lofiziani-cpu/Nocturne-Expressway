@@ -1,0 +1,8 @@
+{
+  "name": "Remix Nocturne Expressway",
+  "description": "Photorealistic 3D night street racing game with wet asphalt reflections, sculpted sports car physics, instanced urban skyline, and procedural audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
